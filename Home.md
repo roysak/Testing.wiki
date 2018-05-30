@@ -1,12 +1,3 @@
-<html>
-  <head>
-    <title>VR View - gallery example</title>
-    <meta name=viewport content="width=device-width, initial-scale=1">
-    <meta charset="utf-8" />
-    <style>
-    </style>
-  </head>
-  <body>
     Welcome to the Testing wiki!
     <div id="vrview"></div>
     <script src="js/vrview.js"></script>
@@ -28,5 +19,3 @@
 		window.addEventListener('load', onLoad);
 
 	</script>
-  </body>
-</html>
